@@ -5,4 +5,5 @@ Welcome to the Sketch_test wiki!
 [Git for Designer - Treehouse Part 1](http://blog.teamtreehouse.com/git-for-designers-part-1)
 
 **Opinion Pieces**
+
 [Git for Design](http://courtnycotten.com/git-for-design/)
