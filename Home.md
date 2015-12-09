@@ -1,6 +1,6 @@
 Welcome to the Sketch_test wiki!
 
-# Resources
+### Resources
 [Git Basics](http://git-scm.com/videos)
 [Git for Designer - Treehouse Part 1](http://blog.teamtreehouse.com/git-for-designers-part-1)
 
